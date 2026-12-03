@@ -3,7 +3,7 @@ import telebot
 import yt_dlp
 import imageio_ffmpeg
 
-TOKEN = '9158102504:AAHjG7zhjltaHpg3688jRPBGKPDkZ14cMys'
+TOKEN = os.getenv("BOT_TOKEN")
 bot = telebot.TeleBot(TOKEN)
 ffmpeg_path = imageio_ffmpeg.get_ffmpeg_exe()
 
